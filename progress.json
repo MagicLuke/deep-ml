@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T22:19:02.903Z",
+  "generated_at": "2026-12-16T22:32:31.696Z",
   "items": {
     "problem:76": {
       "kind": "problem",
@@ -50,6 +50,19 @@
       "last_pushed_at": "2026-12-16T22:19:01.528Z",
       "language": "python",
       "lines": 21
+    },
+    "problem:489": {
+      "kind": "problem",
+      "id": "489",
+      "title": "Log-Probability Ratio for Token Sequences",
+      "difficulty": "medium",
+      "category": "Reinforcement Learning",
+      "url": "https://www.deep-ml.com/problems/489",
+      "path": "problems/0489-log-probability-ratio-for-token-sequences",
+      "first_solved_at": "2026-12-16T22:32:30.341Z",
+      "last_pushed_at": "2026-12-16T22:32:30.341Z",
+      "language": "python",
+      "lines": 37
     }
   }
 }
